@@ -3,4 +3,6 @@ Hey you my guest!
 This is a tiny project I made in 4 hours in June 2016 as a test task to Nekki Summer school.
 Do not judge strictly :)
 
-The project structure has sort of brain damage, because I put source code of the scene in separate folder and the other scripts are inside the prefabs folders (fitted good for a 30 lines of code game). 
+The project structure has sort of brain damage, because I put source code of the scene in separate folder and the other scripts are inside the prefabs folders (fitted good for a 30 lines of code game).
+
+Thanks internet for the art I found.
